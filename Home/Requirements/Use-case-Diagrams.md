@@ -1,0 +1,1 @@
+This section contains the use case diagrams used in the Budget Application development.

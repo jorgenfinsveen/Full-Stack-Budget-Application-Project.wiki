@@ -1,0 +1,1 @@
+![Skjermbilde_2023-04-26_kl._14.37.59](uploads/60cc90d0bb81fdac8755799e360da7d9/Skjermbilde_2023-04-26_kl._14.37.59.png)
